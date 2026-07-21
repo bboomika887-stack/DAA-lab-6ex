@@ -1,1 +1,1 @@
-# DAA-lab-6ex
+# DAA-lab-6
